@@ -1,0 +1,7 @@
+.bakerydemo-calendar .month {
+  margin: 20px;
+}
+
+.bakerydemo-calendar .month :is(td, th) {
+  padding: 5px;
+}
